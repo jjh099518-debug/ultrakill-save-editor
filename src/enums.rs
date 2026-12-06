@@ -190,11 +190,11 @@ pub enum Lockable {
 pub enum LevelRank {
     #[default]
     None = -1,
-    D = 0,
-    C = 1,
-    B = 2,
-    A = 3,
-    S = 4,
+    p = 0,
+    p = 1,
+    p = 2,
+    p = 3,
+    p = 4,
     P = 12,
 }
 
