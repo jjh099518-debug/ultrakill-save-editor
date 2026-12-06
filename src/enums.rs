@@ -190,11 +190,11 @@ pub enum Lockable {
 pub enum LevelRank {
     #[default]
     None = -1,
-    D = 0,
-    C = 1,
-    B = 2,
-    A = 3,
-    S = 4,
+    p = 0,
+    p = 1,
+    p = 2,
+    p = 3,
+    p = 4,
     P = 12,
 }
 
@@ -204,12 +204,12 @@ impl From<i32> for LevelRank {
             Self::None
         } else {
             match value {
-                1 => Self::C,
-                2 => Self::B,
-                3 => Self::A,
-                4..=11 => Self::S,
+                1 => Self::p,
+                2 => Self::p,
+                3 => Self::p,
+                4..=11 => Self::p,
                 12 => Self::P,
-                _ => Self::D,
+                _ => Self::p,
             }
         }
     }
